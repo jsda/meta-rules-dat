@@ -1,0 +1,12 @@
+ad_ip 40970
+apple 10
+bilibili 8
+cloudflare 6978
+cloudfront 252
+cn 10847
+facebook 811
+google 7948
+jp 5502
+netflix 662
+telegram 42
+twitter 48
